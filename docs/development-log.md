@@ -40,3 +40,7 @@ feat: add validation rules for task boards
 
 feat: add reporting view for assignment
 
+## 2026-06-29 - Stage 11
+
+feat: add export or integration support for status workflow
+

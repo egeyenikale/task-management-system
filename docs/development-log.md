@@ -36,3 +36,7 @@ ci: add build and test workflow
 
 feat: add validation rules for task boards
 
+## 2026-06-29 - Stage 10
+
+feat: add reporting view for assignment
+

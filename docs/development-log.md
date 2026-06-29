@@ -44,3 +44,7 @@ feat: add reporting view for assignment
 
 feat: add export or integration support for status workflow
 
+## 2026-06-29 - Stage 12
+
+refactor: improve service boundaries for api tests
+

@@ -48,3 +48,7 @@ feat: add export or integration support for status workflow
 
 refactor: improve service boundaries for api tests
 
+## 2026-06-29 - Stage 13
+
+fix: handle edge cases for user management
+
